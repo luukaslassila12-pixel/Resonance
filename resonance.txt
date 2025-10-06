@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resonance | Moderni yritys</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.8);
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      letter-spacing: 2px;
+      color: #00d1b2;
+    }
+
+    nav a {
+      color: #e0e0e0;
+      margin-left: 25px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00d1b2;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      background: linear-gradient(160deg, #0f0f0f, #1a1a1a, #0a0a0a);
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      color: #00d1b2;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      font-size: 1.1rem;
+      color: #cccccc;
+    }
+
+    section {
+      padding: 100px 60px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .service {
+      background: #151515;
+      padding: 30px;
+      border-radius: 12px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .service:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(0, 209, 178, 0.2);
+    }
+
+    .service h3 {
+      color: #00d1b2;
+      margin-bottom: 10px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      background: #222;
+      color: #fff;
+    }
+
+    button {
+      background: #00d1b2;
+      color: #0a0a0a;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #00bfa3;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 1px solid #222;
+      color: #777;
+    }
+
+    @media(max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      section {
+        padding: 80px 20px;
+      }
+
+      .hero h2 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Resonance</h1>
+    <nav>
+      <a href="#about">Tietoa</a>
+      <a href="#services">Palvelut</a>
+      <a href="#contact">Yhteys</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Resonance</h2>
+    <p>Moderni, luova ja teknologinen yritys, joka tuo ideat eloon digitaalisessa maailmassa. Meidän resonanssimme – sinun kasvusi.</p>
+  </section>
+
+  <section id="about">
+    <h2>Tietoa meistä</h2>
+    <p>Resonance on nuori ja dynaaminen yritys, joka yhdistää luovuuden, teknologian ja modernin ajattelun. Tarjoamme ratkaisuja, jotka resonoivat asiakkaidemme tavoitteiden kanssa ja vievät heidän liiketoimintansa seuraavalle tasolle.</p>
+  </section>
+
+  <section id="services">
+    <h2>Palvelumme</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Sisällöntuotanto</h3>
+        <p>Autamme yrityksiä rakentamaan vahvan brändin laadukkaan sisällön kautta – videoita, tekstejä ja kampanjoita, jotka jäävät mieleen.</p>
+      </div>
+      <div class="service">
+        <h3>Markkinointi & strategia</h3>
+        <p>Luomme tehokkaita kampanjoita ja kasvustrategioita, jotka tavoittavat oikean yleisön ja vahvistavat yrityksesi näkyvyyttä.</p>
+      </div>
+      <div class="service">
+        <h3>Web-suunnittelu</h3>
+        <p>Suunnittelemme ja toteutamme moderneja, nopeita ja näyttäviä verkkosivuja, jotka toimivat kaikilla laitteilla.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Ota yhteyttä</h2>
+    <form action="mailto:info@resonance.fi" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Nimesi" required>
+      <input type="email" name="email" placeholder="Sähköpostisi" required>
+      <textarea name="message" rows="5" placeholder="Kirjoita viestisi..." required></textarea>
+      <button type="submit">Lähetä viesti</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Resonance. Kaikki oikeudet pidätetään.</p>
+  </footer>
+</body>
+</html>
